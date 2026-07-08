@@ -1,0 +1,23 @@
+hooks:
+  on_session_start:
+    - script: ../scripts/check-auth.js
+      description: "Verify migration run is authorized"
+
+  pre_tool_use:
+    - script: ../scripts/validate-command.js
+      description: "Block destructive deletes unless approved"
+
+  post_tool_failure:
+    - script: ../scripts/notify-error.js
+
+  post_response:
+    - script: ../scripts/log-response.js
+
+  pre_query:
+    - script: ../scripts/rate-limit.js
+
+  file_changed:
+    - script: ../scripts/track-changes.js
+
+  on_error:
+    - script: ../scripts/incident-report.js

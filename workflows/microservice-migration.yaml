@@ -1,0 +1,11 @@
+name: microservice-migration
+description: Migrate a scattered repository into a microservice-oriented structure
+steps:
+  - skill: microservice-architecture
+    prompt: "Inventory the repository and produce docs/architecture/migration-plan.md"
+  - skill: microservice-architecture
+    prompt: "Create service folders, rename inconsistent files, and update imports"
+  - skill: microservice-architecture
+    prompt: "Refactor internal code where required for service boundaries"
+  - skill: microservice-architecture
+    prompt: "Write docs/pending-deletions.md and docs/architecture/migration-summary.md"

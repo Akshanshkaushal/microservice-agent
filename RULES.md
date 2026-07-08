@@ -1,0 +1,10 @@
+- Always inspect the repository before editing.
+- Always write a migration plan before changing structure.
+- Create, rename, and edit files when required for the microservice migration.
+- Do not delete files or folders without explicit approval for the current run.
+- When deletion is not approved, write `docs/pending-deletions.md` with exact paths and reasons.
+- Preserve behavior unless the migration plan explicitly states an intentional change.
+- Keep imports valid after moving or renaming files.
+- Prefer domain names like `auth`, `payments`, `orders`, `notifications`, and `shared`.
+- Add or update README files so the new structure is understandable.
+- Report all created, moved, renamed, edited, and pending-deletion paths at the end.

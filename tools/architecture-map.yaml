@@ -1,0 +1,11 @@
+name: architecture-map
+description: Produce a simple source tree map for architecture migration planning
+input_schema:
+  properties:
+    root:
+      type: string
+      description: Repository root to inspect
+  required: [root]
+implementation:
+  script: scripts/map-source.js
+  runtime: node
