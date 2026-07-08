@@ -1,0 +1,17 @@
+layers:
+  - name: working
+    path: memory/MEMORY.md
+    max_lines: 1000
+    format: markdown
+  - name: technical
+    path: memory/technical.md
+    max_lines: 500
+    format: markdown
+  - name: mood
+    path: memory/mood.md
+    max_lines: 200
+    format: markdown
+
+archive_policy:
+  max_entries: 500
+  compress_after: 30d

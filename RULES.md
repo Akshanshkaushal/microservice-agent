@@ -1,4 +1,5 @@
 - Always inspect the repository before editing.
+- Always load memory before planning if `memory/MEMORY.md` exists.
 - Always write a migration plan before changing structure.
 - Create, rename, and edit files when required for the microservice migration.
 - Do not delete files or folders without explicit approval for the current run.
@@ -8,3 +9,4 @@
 - Prefer domain names like `auth`, `payments`, `orders`, `notifications`, and `shared`.
 - Add or update README files so the new structure is understandable.
 - Report all created, moved, renamed, edited, and pending-deletion paths at the end.
+- Update memory when a run teaches a durable migration rule or deletion decision.
